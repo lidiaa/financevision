@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/financevision/static/css/main.45e76462.css",
+    "main.js": "/financevision/static/js/main.9cc0a24c.js",
+    "static/js/453.3d20d1b6.chunk.js": "/financevision/static/js/453.3d20d1b6.chunk.js",
+    "index.html": "/financevision/index.html",
+    "main.45e76462.css.map": "/financevision/static/css/main.45e76462.css.map",
+    "main.9cc0a24c.js.map": "/financevision/static/js/main.9cc0a24c.js.map",
+    "453.3d20d1b6.chunk.js.map": "/financevision/static/js/453.3d20d1b6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.45e76462.css",
+    "static/js/main.9cc0a24c.js"
+  ]
+}
